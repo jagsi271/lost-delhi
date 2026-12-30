@@ -1,0 +1,114 @@
+/* Getting about: one line runs down the whole wall and every loss is a stop on it. It is a tram rail, then the trolleybus wire, the river of boats,
+   the narrow gauge, a road, wheel ruts, an air-mail stripe, tyre tracks, a bus lane and a painted bus stripe, and it ends in a buffer.
+   Straight lengths are backgrounds of the bills, which stand out one half-width on each side so that --x means the same everywhere; the crossings are the .edge pieces between bills. --x is where the line stands, in per cent of the wall;
+   the way each crossing is drawn (left or right) is DIR in src/art/moving_tex.py, so change both together. */
+.w-moving{--ink:#17181f;--accent:#9c2410;--paint:#17181f;--display:'League Gothic','Khand',sans-serif;--names:'Khand',sans-serif;--ui:'Khand','Hind',sans-serif;--wall:url(../t/wall-moving.webp);--sheet:url(../t/sheet-moving.webp);--sheet2:url(../t/sheet-moving-2.webp);--sheet3:url(../t/sheet-moving-3.webp)}
+.w-moving.wing{overflow-x:hidden}
+/* the title is a roller blind */
+.w-moving .mast{position:relative;z-index:3;padding-bottom:0}
+.w-moving .mast h1{border:40px solid transparent;border-image:url(../t/moving-blind.webp) 80 fill/40px round;margin:14px -10px 0;padding:0 0 4px;color:#f4c21a}
+.w-moving .mast .t-en{text-transform:uppercase;letter-spacing:.02em;font-size:clamp(66px,17vw,236px);line-height:.95}
+.w-moving .mast .t-hi{color:#f7f1df;font-weight:600}
+.w-moving .mast .t-ur{color:#f7f1df}
+.w-moving .mast .line{background:#f4c21a;margin:-18px 0 0 26px;position:relative;font-size:20px}
+.w-moving .wall{padding-top:0}
+/* the line */
+.w-moving .bill{margin:0 -55px;padding:26px 55px 30px;background:url(../t/moving-stop.webp) var(--x,50%) var(--st,12px)/110px 40px no-repeat,var(--v,url(../t/moving-v10.webp)) var(--x,50%) 0/110px 120px no-repeat round}
+.w-moving .b1{margin-top:-40px;padding-top:66px}
+.w-moving .edge{display:block;position:relative;z-index:0;height:100px}
+.w-moving .edge::before{content:'';position:absolute;top:0;height:0;left:-55px;right:-55px;border:solid transparent;border-width:100px 110px 0;border-image:var(--c) 300 330 0 330/100px 110px 0 110px round}
+.w-moving .b1{--v:url(../t/moving-v1.webp)}.w-moving .b2{--v:url(../t/moving-v2.webp)}.w-moving .b3{--v:url(../t/moving-v3.webp)}.w-moving .b4{--v:url(../t/moving-v4.webp)}.w-moving .b5{--v:url(../t/moving-v5.webp)}.w-moving .b6{--v:url(../t/moving-v6.webp)}.w-moving .b7{--v:url(../t/moving-v7.webp)}.w-moving .b8{--v:url(../t/moving-v8.webp)}.w-moving .b9{--v:url(../t/moving-v9.webp)}.w-moving .b10{--v:url(../t/moving-v10.webp)}
+.w-moving .b1{background-size:110px 40px,110px 120px}.w-moving .b2{background-size:110px 40px,110px 160px}.w-moving .b3{background-size:110px 40px,110px 96px}.w-moving .b4{background-size:110px 40px,110px 132px}.w-moving .b5{background-size:110px 40px,110px 144px}.w-moving .b6{background-size:110px 40px,110px 120px}.w-moving .b7{background-size:110px 40px,110px 144px}.w-moving .b8{background-size:110px 40px,110px 135px}.w-moving .b9{background-size:110px 40px,110px 120px}.w-moving .b10{background-size:110px 40px,110px 120px}
+.w-moving .edge:nth-of-type(1){--c:url(../t/moving-x1.webp)}.w-moving .edge:nth-of-type(2){--c:url(../t/moving-x2.webp)}.w-moving .edge:nth-of-type(3){--c:url(../t/moving-x3.webp)}.w-moving .edge:nth-of-type(4){--c:url(../t/moving-x4.webp)}.w-moving .edge:nth-of-type(5){--c:url(../t/moving-x5.webp)}.w-moving .edge:nth-of-type(6){--c:url(../t/moving-x6.webp)}.w-moving .edge:nth-of-type(7){--c:url(../t/moving-x7.webp)}.w-moving .edge:nth-of-type(8){--c:url(../t/moving-x8.webp)}.w-moving .edge:nth-of-type(9){--c:url(../t/moving-x9.webp)}.w-moving .edge:nth-of-type(10){--c:url(../t/moving-x10.webp)}
+/* a wing with more stops than ten runs straight on, and always ends in the buffer */
+.w-moving .bill:nth-of-type(n+11){--x:92%}
+.w-moving .edge:nth-of-type(n+11)::before{border:0;border-image:none;height:100%;left:50%;width:110px;margin-left:-55px;background:url(../t/moving-v10.webp) 0 0/110px 120px}
+.w-moving .b1{--x:92%}.w-moving .b2{--x:8%}.w-moving .b3{--x:92%}.w-moving .b4{--x:8%}.w-moving .b5{--x:92%}.w-moving .b6{--x:8%}.w-moving .b7{--x:92%}.w-moving .b8{--x:8%}.w-moving .b9{--x:50%}.w-moving .b10{--x:92%}
+.w-moving .edge:nth-of-type(1){margin:0 8% 0 8%}.w-moving .edge:nth-of-type(2){margin:0 8% 0 8%}.w-moving .edge:nth-of-type(3){margin:0 8% 0 8%}.w-moving .edge:nth-of-type(4){margin:0 8% 0 8%}.w-moving .edge:nth-of-type(5){margin:0 8% 0 8%}.w-moving .edge:nth-of-type(6){margin:0 8% 0 8%}.w-moving .edge:nth-of-type(7){margin:0 8% 0 8%}.w-moving .edge:nth-of-type(8){margin:0 50% 0 8%}.w-moving .edge:nth-of-type(9){margin:0 8% 0 50%}.w-moving .edge:nth-of-type(10){margin:0 8% 0 8%}
+/* ticket stock, each with its own punch or perforation */
+.w-moving .bill .txt{border:40px solid transparent;border-image:var(--k,url(../t/moving-buff.webp)) 80 fill/40px round;padding:0;margin-top:-26px}
+.w-moving .b1{--k:url(../t/moving-yellow.webp)}.w-moving .b2{--k:url(../t/moving-green.webp)}.w-moving .b3{--k:url(../t/moving-buff.webp)}.w-moving .b4{--k:url(../t/moving-pink.webp)}.w-moving .b5{--k:url(../t/moving-tin.webp)}.w-moving .b6{--k:url(../t/moving-white.webp)}.w-moving .b7{--k:url(../t/moving-tag.webp)}.w-moving .b8{--k:url(../t/moving-orange.webp)}.w-moving .b9{--k:url(../t/moving-tar.webp)}.w-moving .b10{--k:url(../t/moving-yellow.webp)}
+.w-moving .b5 .txt,.w-moving .b9 .txt{--ink:#fbf6e6;--accent:#ffd84a;color:var(--ink)}
+.w-moving .b5 .went b,.w-moving .b9 .went b,.w-moving .b5 .go,.w-moving .b9 .go{background:#f4c21a;color:#17181f}
+.w-moving .b8 .txt{--accent:#5c1204}
+.w-moving .b4 .txt{--accent:#7d1a0c}
+.w-moving .now{--accent:#9c2410;color:#14161a}
+.w-moving .bill .txt{color:var(--ink)}
+.w-moving .bill .nm{text-transform:uppercase;letter-spacing:.015em;font-size:clamp(46px,12vw,64px);line-height:.96;margin:8px 0 6px}
+.w-moving .bill .nm-hi{font-weight:600;font-size:29px;line-height:1.15}
+.w-moving .bill .nm-ur{font-size:23px}
+.w-moving .no{font-size:18px}
+.w-moving .went,.w-moving .now{font-size:18px;line-height:1.3}
+.w-moving .go{font-size:21px;border-radius:0}
+.w-moving .b1{--r:-2deg}.w-moving .b2{--r:1.2deg}.w-moving .b3{--r:-1.4deg}.w-moving .b5{--r:2deg}.w-moving .b6{--r:-3deg}.w-moving .b7{--r:5deg}.w-moving .b8{--r:-1deg}.w-moving .b9{--r:1.5deg}
+.w-moving .bare{position:relative;z-index:1;margin-top:-4px}
+/* the entries: the same ticket stock */
+.w-moving .walltext,.w-moving .record,.w-moving .ground,.w-moving .printer,.w-moving .tl,.w-moving .dis{border:40px solid transparent;border-image:url(../t/moving-buff.webp) 80 fill/40px round;padding:0}
+.w-moving .walltext{border-image-source:url(../t/moving-yellow.webp)}
+.w-moving .tl{border-image-source:url(../t/moving-green.webp)}
+.w-moving .dis{border-image-source:url(../t/moving-pink.webp);--accent:#7d1a0c}
+.w-moving .printer{border-image-source:url(../t/moving-white.webp)}
+.w-moving.one .nm,.w-moving.one h2{text-transform:uppercase;letter-spacing:.015em}
+.w-moving .nums span,.w-moving .form,.w-moving .sure,.w-moving .cmp table,.w-moving .also li,.w-moving .tl li,.w-moving .printer{font-size:18px;line-height:1.35}
+.w-moving .also{--accent:#9c2410}
+.w-moving .cmp h2,.w-moving .also h2,.w-moving .nums b{display:table;background:#f4c21a;color:#17181f;padding:7px 14px 1px;transform:rotate(-.8deg)}
+.w-moving .cmp thead th{background:#f7f1df;color:#17181f;padding:9px 16px 5px;font-size:18px}
+@media (max-width:819px){
+ .w-moving .bill .txt{margin-right:26px}
+ .w-moving .bill:nth-of-type(even) .txt{margin:-26px 0 0 26px}
+ .w-moving .b9 .txt{margin-inline:0}
+ .w-moving .b7 .pic img,.w-moving .b1 .pic img{max-height:74vh}
+}
+@media (min-width:820px){
+ .w-moving .wall{padding-bottom:70px}
+ .w-moving .bill{margin:0 -110px;padding:20px 110px;grid-template-rows:auto}
+ .w-moving .b1{margin-top:-60px;padding-top:80px}
+ .w-moving .bill .txt{margin-top:var(--ty,60px)}
+ .w-moving .bill .pic img{max-height:none;width:100%}
+ .w-moving .edge{height:200px;margin:0}
+ .w-moving .edge::before{left:-110px;right:-110px;border-width:200px 220px 0;border-image-width:200px 220px 0 220px}
+ .w-moving .edge:nth-of-type(n+11)::before{width:220px;margin-left:-110px;background-size:220px 240px}
+ .w-moving .b1{background-size:220px 80px,220px 240px}.w-moving .b2{background-size:220px 80px,220px 320px}.w-moving .b3{background-size:220px 80px,220px 192px}.w-moving .b4{background-size:220px 80px,220px 264px}.w-moving .b5{background-size:220px 80px,220px 288px}.w-moving .b6{background-size:220px 80px,220px 240px}.w-moving .b7{background-size:220px 80px,220px 288px}.w-moving .b8{background-size:220px 80px,220px 270px}.w-moving .b9{background-size:220px 80px,220px 240px}.w-moving .b10{background-size:220px 80px,220px 240px}
+ .w-moving .b1{--x:44%}.w-moving .b2{--x:6%}.w-moving .b3{--x:60%}.w-moving .b4{--x:12%}.w-moving .b5{--x:92%}.w-moving .b6{--x:38%}.w-moving .b7{--x:66%}.w-moving .b8{--x:4%}.w-moving .b9{--x:45%}.w-moving .b10{--x:80%}
+ .w-moving .edge:nth-of-type(1){margin:0 56% 0 6%}.w-moving .edge:nth-of-type(2){margin:0 40% 0 6%}.w-moving .edge:nth-of-type(3){margin:0 40% 0 12%}.w-moving .edge:nth-of-type(4){margin:0 8% 0 12%}.w-moving .edge:nth-of-type(5){margin:0 8% 0 38%}.w-moving .edge:nth-of-type(6){margin:0 34% 0 38%}.w-moving .edge:nth-of-type(7){margin:0 34% 0 4%}.w-moving .edge:nth-of-type(8){margin:0 55% 0 4%}.w-moving .edge:nth-of-type(9){margin:0 20% 0 45%}.w-moving .edge:nth-of-type(10){margin:0 20% 0 30%}
+ .w-moving .bill:nth-of-type(n+11){--x:80%;--pc:1/6;--tc:5/9}
+ .w-moving .b1{--pc:1/5;--tc:7/13;--ty:70px}
+ .w-moving .b1 .pic{margin:-30px 20px -120px -6px}
+ .w-moving .b2{--pc:3/13;--tc:2/7;--ty:370px;--st:330px}
+ .w-moving .b2 .pic{margin:-40px -30px 0 0}
+ .w-moving .b3{--pc:1/9;--tc:9/13;--ty:-190px;--st:60px}
+ .w-moving .b3 .pic{margin:120px 40px 0 -20px}
+ .w-moving .b4{--pc:9/13;--tc:3/9;--ty:30px;--st:230px}
+ .w-moving .b4 .pic{margin:-60px -14px 0 -16px;--r:4deg;z-index:3}
+ .w-moving .b5{--pc:1/10;--tc:8/12;--ty:330px;--st:120px}
+ .w-moving .b5 .pic{margin:-130px 20px 0 0}
+ .w-moving .b6{--pc:1/5;--tc:5/13;--ty:10px;--st:560px}
+ .w-moving .b6 .pic{margin:-330px -20px 0 -10px}
+ .w-moving .b7{--pc:9/13;--tc:2/8;--ty:120px;--st:24px}
+ .w-moving .b7 .pic{margin:-150px 10px -60px 40px}
+ .w-moving .b8{--pc:6/13;--tc:2/6;--ty:90px;--st:170px}
+ .w-moving .b8 .pic{margin:-30px -20px 0 -70px}
+ .w-moving .b9{--pc:7/12;--tc:1/5;--ty:190px;--st:156px}
+ .w-moving .b9 .pic{margin:-60px 0 -120px 40px}
+ .w-moving .b10{--pc:1/12;--tc:2/8;--ty:390px;--st:640px}
+ .w-moving .b10 .pic{margin:0 0 0 -10px;--r:-1deg}
+ .w-moving .b1 .nm{font-size:clamp(64px,8.6vw,124px);line-height:.9}
+ .w-moving .b3 .nm,.w-moving .b9 .nm{font-size:clamp(52px,5.8vw,82px)}
+ .w-moving .b7 .nm,.w-moving .b10 .nm{font-size:clamp(56px,6.4vw,92px)}
+ /* two headings run up the side of the ticket, as on a stub */
+ .w-moving .b4 .txt,.w-moving .b6 .txt{min-height:680px;padding-left:150px}
+ .w-moving .b4 .nm,.w-moving .b6 .nm{position:absolute;left:-14px;top:596px;width:604px;margin:0;font-size:76px;line-height:.92;transform-origin:0 0;transform:rotate(-90deg)}
+ .w-moving .b6 .nm{font-size:88px}
+ .w-moving .b8 .nm{font-size:clamp(56px,6vw,86px)}
+ .w-moving .bare{margin-left:0}
+}
+@media (min-width:820px) and (max-width:1079px){
+ .w-moving .b2{--tc:2/8;--ty:290px}
+ .w-moving .b3{--pc:1/8;--tc:8/13}
+ .w-moving .b4{--pc:10/13;--tc:3/10}
+ .w-moving .b5{--tc:7/12;--ty:250px}
+ .w-moving .b8{--tc:2/7}
+ .w-moving .b9{--tc:1/6;--pc:8/13}
+ .w-moving .b10{--ty:270px}
+ .w-moving .b2 .nm,.w-moving .b5 .nm,.w-moving .b8 .nm,.w-moving .b9 .nm{font-size:48px}
+}

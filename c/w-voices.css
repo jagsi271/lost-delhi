@@ -1,0 +1,121 @@
+/* Voices: a lithographed Urdu book, read from the right. Every entry is a whole litho page with a ruled border, hung from the right edge;
+   its name in Nastaliq is the picture, set as live text and run off the sheet. The hours before dawn get a night of their own. */
+.w-voices{--ink:#1e1733;--accent:#4a1f7a;--paint:#1e1733;--display:'Eczar',serif;--names:'Eczar',serif;--wall:url(../t/wall-voices.webp);--sheet:url(../t/voices-green.webp);--sheet2:url(../t/voices-rose.webp);--sheet3:url(../t/voices-violet.webp);--b:34px}
+.w-voices .nm{font-weight:700;letter-spacing:-.012em}
+.w-voices .nm-ur{color:var(--u,#a0203f);font-weight:400}
+
+/* title: Urdu first and largest, at the right */
+.w-voices.wing{overflow-x:hidden}
+.w-voices .mast{max-width:none;padding-bottom:0}
+.w-voices .mast h1{display:flex;flex-wrap:wrap;flex-direction:row-reverse;align-items:flex-end;margin:14px 0 0}
+.w-voices .mast h1 span{margin:0}
+.w-voices .mast .t-ur{flex:none;width:100%;font-size:34vw;line-height:1.75;margin:-8vw -2vw 4vw 0;color:#1e1733;text-shadow:.028em .02em 0 #f4e58c;white-space:nowrap}
+.w-voices .mast .t-en{font-weight:700;font-size:clamp(56px,11vw,150px)}
+.w-voices .mast .t-hi{font-size:clamp(34px,6vw,84px);margin:0 .3em}
+.w-voices .mast .line{margin:10px 0 0 auto;transform:rotate(.6deg)}
+
+/* the litho pages */
+.w-voices .wall{max-width:none;padding-inline:0}
+.w-voices .bill{border:var(--b) solid transparent;border-image:var(--page) 90 fill/var(--b) stretch;margin:0 8px 34px;padding:4px 4px 10px}
+.w-voices .bill .txt{border:0;border-image:none;padding:0;margin-top:14px}
+.w-voices .b1,.w-voices .b7{--page:url(../t/voices-green.webp)}
+.w-voices .bill,.w-voices .b4,.w-voices .b11{--page:url(../t/voices-rose.webp)}
+.w-voices .b2,.w-voices .b8,.w-voices .b10{--page:url(../t/voices-violet.webp)}
+.w-voices .b1,.w-voices .b6,.w-voices .b9{--page:url(../t/voices-lemon.webp)}
+.w-voices .b3,.w-voices .b7{--page:url(../t/voices-green.webp)}
+.w-voices .bill .nm-ur{display:block;white-space:nowrap;line-height:1.95;font-size:21vw;margin:0 -2vw 0 0}
+.w-voices .b1 .nm-ur,.w-voices .b8 .nm-ur{font-size:11.5vw}
+.w-voices .b3 .nm-ur,.w-voices .b2 .nm-ur{font-size:15vw}
+.w-voices .b4 .nm-ur{font-size:44vw;color:#1f3f6e;line-height:1.75}.w-voices .b7 .nm-ur{font-size:29vw;line-height:2.2}
+.w-voices .bill .pic{margin:0 -20px}
+.w-voices .b2 .pic,.w-voices .b3 .pic,.w-voices .b9 .pic{margin:-12px -34px 0}
+.w-voices .b6 .pic{margin:-20px -40px 0 -46px}
+.w-voices .now{max-width:none}
+.w-voices .bare{margin:30px auto}
+.w-voices .bare ul{direction:rtl}.w-voices .bare li{direction:ltr}
+.w-voices .along a{background:#1e1733}
+
+/* 2.30 in the morning */
+.w-voices .b5{--page:none;border:0;border-image:none;margin-inline:0;padding:40px var(--gutter) 46px;background:#1b2150 url(../t/voices-night.webp);color:#f4eeda;--accent:#f4e58c}
+.w-voices .b5 .went b{background:#f4e58c;color:#1b2150}
+.w-voices .b5 .go{color:#1b2150}.w-voices .b5 .go:hover{background:#fff}
+.w-voices .b5 .now{--accent:#4a1f7a}
+.w-voices .now sup a{color:#4a1f7a}
+
+@media (min-width:820px) and (max-width:999px){
+ .w-voices .bill{display:block;margin:0 0 40px 40px;padding:14px 18px 20px}
+ .w-voices .bill .pic,.w-voices .b2 .pic,.w-voices .b3 .pic,.w-voices .b9 .pic{float:right;width:50%;margin:0 -30px 12px 26px}
+ .w-voices .b6 .pic{float:none;width:auto;margin:-20px -40px 10px -80px}
+ .w-voices .bill .txt{position:static;margin:0}
+ .w-voices .bill .now{overflow:hidden}
+ .w-voices .bill .nm-ur{font-size:13vw}.w-voices .b1 .nm-ur,.w-voices .b8 .nm-ur{font-size:11.5vw}.w-voices .b4 .nm-ur{font-size:24vw;line-height:1.95}
+ .w-voices .bill::after{content:'';display:block;clear:both}
+}
+@media (min-width:1000px){
+ .w-voices{--b:52px}
+ .w-voices .mast{padding:14px 0 0 calc(var(--gutter)*2);position:relative}
+ .w-voices .mast h1{display:block;position:relative;margin:0}
+ .w-voices .mast .t-ur{display:block;width:auto;font-size:26vw;line-height:1.7;margin:-11vw -1vw 4.6vw 0}
+ .w-voices .mast .t-en{position:absolute;left:0;bottom:11.6vw;font-size:clamp(70px,9.4vw,170px)}
+ .w-voices .mast .t-hi{position:absolute;left:0;bottom:6.2vw;font-size:clamp(40px,5vw,90px)}
+ .w-voices .mast .line{position:absolute;left:calc(var(--gutter)*2);top:7vw;margin:0;max-width:20ch}
+ .w-voices .wall{padding:0 0 40px;overflow:hidden}
+ .w-voices .bill{clear:both;width:var(--w,96%);margin:0 0 44px auto;padding:10px 14px 18px;column-gap:26px}
+ .w-voices .bill .pic{grid-column:var(--pc);align-self:var(--pa,end)}
+ .w-voices .bill .pic img{max-height:none;width:100%}
+ .w-voices .bill .txt{grid-column:1/13;margin:0;padding-top:var(--pt,0);pointer-events:none}
+ .w-voices .bill .txt>*{pointer-events:auto;margin-left:var(--l,0);max-width:var(--m,none)}
+ .w-voices .bill .txt>.nm-ur{font-size:44px;line-height:1.95;margin-left:0;max-width:none;display:inline-block}
+ .w-voices .bill .txt>.nm-hi{font-size:30px}
+ .w-voices .b1 .txt>.nm-ur,.w-voices .b4 .txt>.nm-ur,.w-voices .b8 .txt>.nm-ur{position:absolute;right:var(--ur,-5vw);top:var(--ut,0);margin:0;font-size:var(--us)}
+ /* 1: the storyteller's name across the whole opening */
+ .w-voices .b1{--w:96%;--pa:start;--pc:1/8;--l:59%;--us:11.4vw;--ut:-6vw;--ur:-3.4vw;--pt:18.5vw}
+ .w-voices .b1 .txt{min-height:79vw}
+ .w-voices .b1 .pic{margin:19vw 0 -40px -70px;--r:-4deg}
+ /* 2 and 3: facing pages, the right one first */
+ .w-voices .b2{float:right;clear:none;--w:52%}
+ .w-voices .b3{float:left;clear:none;--w:44%;margin:130px 0 60px -12px}
+ .w-voices .b2,.w-voices .b9,.w-voices .b10{display:block}
+ .w-voices .b3{display:block;padding-bottom:calc(44vw*.66 + 14px)}
+ .w-voices .b2 .pic{margin:-40px -60px 18px -50px;--r:1.2deg}
+ .w-voices .b3 .pic{position:absolute;left:-36px;right:-60px;bottom:-70px;--r:-1.4deg}
+ /* 4: four letters */
+ .w-voices .b4{--w:88%;--pc:1/5;--l:43%;--m:52%;--us:30vw;--ut:-22vw;--ur:-3vw;--pt:31vw}
+ .w-voices .b4 .pic{margin:-30px 0 -70px -34px;--r:2deg}
+ /* 5: night, edge to edge */
+ .w-voices .b5{width:auto;--pc:8/13;margin:20px 0 70px;padding:80px 60px 70px}
+ .w-voices .b5 .txt{grid-column:2/7}
+ .w-voices .b5 .pic{margin:-120px 0 -120px;--r:.8deg}
+ .w-voices .b5 .nm{font-size:clamp(44px,5.6vw,84px);line-height:.98}
+ /* 6: a horn as long as the page */
+ .w-voices .b6{--w:92%}
+ .w-voices .b6 .pic{grid-column:1/13;grid-row:1;align-self:start;margin:-5vw 3vw -14vw -13vw;--r:-17deg}
+ .w-voices .b6 .txt{--pt:15vw;--l:66%;min-height:calc(50vw + 150px)}
+ .w-voices .b6 .txt>.now{position:absolute;left:0;top:50vw;margin:0;width:58%}
+ /* 7: the poster is the page; the text has a narrow page of its own */
+ .w-voices .b7{width:auto;margin-right:0;border:0;border-image:none;--pc:7/13;padding:0 0 0 24px}
+ .w-voices .b7 .pic{margin-right:-34px;--r:1.4deg}
+ .w-voices .b7 .txt{grid-column:2/7;align-self:end;border:var(--b) solid transparent;border-image:var(--page) 90 fill/var(--b) stretch;margin-bottom:40px;padding:0 8px 8px}
+ /* 8: the outing walks right across */
+ .w-voices .b8{--w:97%;--pa:start;--pc:1/6;--l:48%;--m:46%;--us:15vw;--ut:-8vw;--ur:-4vw;--pt:22vw}
+ .w-voices .b8 .txt{min-height:78vw}
+ .w-voices .b8 .pic{margin:24vw 20px -30px -60px;--r:-9deg}
+ /* 9 and 10 */
+ .w-voices .b9{float:right;clear:none;--w:54%;margin-top:150px}
+ .w-voices .b10{float:left;clear:none;--w:42%;margin:190px 0 60px -12px}
+ .w-voices .b9 .pic{margin:-90px -60px 16px -60px;--r:-1deg}
+ .w-voices .b10 .pic{margin:-70px -10px 10px -40px}
+ /* 11 */
+ .w-voices .b11{--w:84%;--pc:8/13}
+ .w-voices .b11 .txt{grid-column:1/8;align-self:center}
+ .w-voices .b11 .pic{margin:-60px -40px -70px 10px;--r:-1.2deg}
+ .w-voices .wall .edge{display:none}
+ .w-voices .wall .bare{clear:both;margin:70px 6% 0 auto;max-width:1000px}
+}
+
+/* one entry: the same litho papers */
+.w-voices.one .walltext,.w-voices.one .record,.w-voices.one .printer,.w-voices.one .dis,.w-voices.one .tl,.w-voices.one .ground{border-width:var(--b);border-image-slice:90 fill;border-image-width:var(--b)}
+.w-voices.one .walltext{border-image-source:url(../t/voices-lemon.webp)}
+.w-voices.one .entry .head{padding-top:22px}
+.w-voices.one .head .nm-ur{display:block;color:#f4e58c;font-size:clamp(40px,7vw,84px);line-height:1.8;white-space:nowrap;margin:0 0 0 -4px;text-align:right}
+.w-voices.one .stage{background-color:#c9718a}

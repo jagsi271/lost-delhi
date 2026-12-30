@@ -1,0 +1,86 @@
+/* Settlements: raw brick and doors. Office paper pasted over older office paper at the top; by the last third there is mostly brick. */
+.w-settlements{--ink:#1c1c22;--accent:#5a2d82;--paint:#f6f0e2;--display:'Special Elite','Courier Prime',monospace;--names:'Mukta',sans-serif;--wall:url(../t/settlements-brick.webp);--sheet:url(../t/settlements-notice-1.webp);--sheet2:url(../t/settlements-notice-2.webp);--sheet3:url(../t/settlements-notice-3.webp);background:#5e382d var(--wall) 0 0/960px}
+.w-settlements .paper,.w-settlements .bill .txt,.w-settlements .walltext,.w-settlements .record,.w-settlements .printer,.w-settlements .dis,.w-settlements .ground,.w-settlements .tl{border-width:38px;border-image-slice:52 fill;border-image-width:38px;padding:4px 8px 6px 12px}
+.w-settlements .tl{padding-left:0}
+.w-settlements .nm,.w-settlements .mast .t-en{letter-spacing:-.02em}
+.w-settlements .went{font:400 17px/1.55 var(--display)}
+.w-settlements .went b{font-weight:400;padding:4px 7px 1px}
+.w-settlements.wing .no{font:400 17px/1 var(--display)}
+.w-settlements .go{font:400 19px/1.1 var(--display);padding:14px 16px 9px}
+.w-settlements .nm-hi{font-weight:600}
+.w-settlements .nm-ur{white-space:nowrap}
+.w-settlements .b4 .say,.w-settlements .b8 .say,.w-settlements .b9 .say{font-weight:600}
+/* the title is chalked on the brick; the last letters were never finished */
+.w-settlements .mast .t-en{display:block;font-size:clamp(52px,14.6vw,214px);line-height:.92;margin:8px 0 0 -.03em}
+.w-settlements .mast .t-hi{font-weight:700}
+/* staple and file holes */
+.w-settlements .bill .txt{position:relative}
+.w-settlements .bill .txt::before{content:'';position:absolute;top:-6px;left:44%;width:44px;height:19px;background:url(../t/settlements-staple.webp) 0 0/100% 100%}
+.w-settlements .b3 .txt::after,.w-settlements .b6 .txt::after{content:'';position:absolute;left:-22px;top:42%;width:26px;height:26px;background:url(../t/settlements-hole.webp) 0 0/100% 100%}
+.w-settlements .b2,.w-settlements .b7{--r:-1.3deg}.w-settlements .b3{--r:.8deg}.w-settlements .b5{--r:-.9deg}.w-settlements .b10{--r:.6deg}
+/* one set straight on the brick, in chalk */
+.w-settlements .bill.b4 .txt,.w-settlements .bill.b9 .txt{border:0;border-image:none;padding:0}
+.w-settlements .bill.b4,.w-settlements .bill.b9{--ink:#fbf7ec;--accent:#ffe27a;color:#fbf7ec;text-shadow:0 0 3px #38201a,0 1px 2px #38201a}
+.w-settlements .b4 .txt::before,.w-settlements .b8 .txt::before,.w-settlements .b9 .txt::before{display:none}
+.w-settlements .b4 .txt,.w-settlements .b9 .txt{margin-top:18px}
+.w-settlements .b4 .now,.w-settlements .b9 .now,.w-settlements .b8 .now{text-shadow:none;--accent:#1450a0}
+.w-settlements .b4 .went b,.w-settlements .b8 .went b,.w-settlements .b9 .went b,.w-settlements .b4 .go,.w-settlements .b8 .go,.w-settlements .b9 .go{color:#2a1712;text-shadow:none}
+/* one on the other leaf of the door */
+.w-settlements .bill.b8{--ink:#f7f2e4;--accent:#ffe27a;color:#f7f2e4}
+.w-settlements .bill.b8 .txt{border:0;border-image:none;margin:10px 0 0;padding:74px 34px 80px;background:#1d3638 url(../t/settlements-door.webp) 0 0/560px;box-shadow:5px 8px 12px rgba(15,8,6,.65);text-shadow:0 0 3px #10201f,0 0 6px #10201f}
+.w-settlements .bill.b8 .txt::after{content:'';position:absolute;left:0;right:0;bottom:26px;height:34px;background:#18302f;box-shadow:0 4px 5px rgba(0,0,0,.6)}
+.w-settlements .bill.b8 .txt::before{display:block;top:22px;left:0;width:100%;height:34px;background:#18302f;box-shadow:0 4px 5px rgba(0,0,0,.6)}
+/* the paper gives out */
+.w-settlements .b8{margin-top:90px}.w-settlements .b9{margin-top:120px}.w-settlements .b10{margin-top:150px;margin-bottom:150px}
+.w-settlements .b9 .pic img{max-width:62%;margin-left:0}
+.w-settlements .bare{margin-top:120px}
+@media (min-width:820px){
+ .w-settlements .wall{overflow:hidden}
+ .w-settlements .bill .pic img{max-height:none;width:100%}
+ .w-settlements .b1{--pc:1/11;--tc:7/13;--ty:clamp(360px,45.5vw,625px);margin-top:-10px}
+ .w-settlements .b1 .pic{margin-left:calc(var(--gutter)*-1.6)}
+ .w-settlements .b2{--pc:2/7;--tc:7/12;--ty:110px;margin-top:-60px}
+ .w-settlements .b2 .pic{margin-right:-34px}
+ .w-settlements .b3{--pc:1/13;--tc:2/9;margin-top:10px}
+ .w-settlements .b3 .txt{grid-row:2;margin-top:-58px}
+ .w-settlements .b4{--pc:10/13;--tc:4/10;margin-top:-170px}
+ .w-settlements .bill.b4 .txt{align-self:end;margin:0 46px 60px 0;padding-top:230px}
+ .w-settlements .b5{--pc:1/12;--tc:7/13;margin-top:30px}
+ .w-settlements .b5 .pic{margin-left:calc(var(--gutter)*-1)}
+ .w-settlements .b5 .txt{grid-row:2;margin-top:-36px}
+ .w-settlements .b6{--pc:5/13;--tc:1/6;--ty:100px;margin-top:50px}
+ .w-settlements .b6 .txt{margin-right:46px}
+ .w-settlements .b6 .pic{margin-right:calc(var(--gutter)*-2)}
+ .w-settlements .b7{--pc:1/8;--tc:8/13;--ty:230px;margin-top:40px}
+ .w-settlements .b8{--pc:4/8;--tc:8/12;margin-top:120px}
+ .w-settlements .b8 .pic,.w-settlements .bill.b8 .txt{align-self:end;margin:0}
+ .w-settlements .bill.b8 .txt{margin-bottom:12px}
+ .w-settlements .b9{--pc:2/5;--tc:5/9;margin-top:210px}
+ .w-settlements .b9 .pic img{max-width:none}
+ .w-settlements .b9 .txt{margin:30px 0 0 24px}
+ .w-settlements .b10{--pc:8/12;--tc:4/9;margin:260px 0 230px}
+ .w-settlements .b10 .pic{align-self:start}
+ .w-settlements .b10 .txt{margin:200px 20px 0 0}
+ .w-settlements .bare{margin-right:auto;max-width:820px}
+}
+@media (max-width:819px){
+ .w-settlements .bill .txt{margin-top:-10px}
+ .w-settlements .b5 .txt,.w-settlements .b6 .txt,.w-settlements .b10 .txt{margin-top:10px}
+ .w-settlements .b4 .txt,.w-settlements .b9 .txt{margin-top:18px}
+ .w-settlements .b8 .txt{margin-top:10px}
+}
+@media (min-width:820px) and (max-width:1099px){
+ .w-settlements .bill .nm{font-size:34px}
+ .w-settlements .b2{--pc:1/7;--tc:7/13}
+ .w-settlements .b2 .pic{margin-right:-14px}
+ .w-settlements .b6{--pc:3/13;--tc:1/9}
+ .w-settlements .b6 .txt{grid-row:2;margin:-24px 0 0}
+ .w-settlements .b7{--pc:1/11;--tc:5/13}
+ .w-settlements .b7 .txt{grid-row:2;margin-top:6px}
+ .w-settlements .b8{--pc:2/7;--tc:7/13}
+ .w-settlements .b9{--pc:1/5;--tc:5/11}
+ .w-settlements .b10{--pc:8/13;--tc:2/8}
+}
+/* one entry */
+.w-settlements.one .stage{background-size:900px}
+.w-settlements .next a,.w-settlements .along a{font-size:25px;line-height:1.25}

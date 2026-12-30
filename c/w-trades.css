@@ -1,0 +1,99 @@
+/* Trades: the wall of a workshop. Old green boards the width of the page, a signboard over the door, three shelves and two slack strings.
+   Objects hang from nails or stand on a shelf at their own size; the writing is on whatever was to hand: wrapping paper, a slate, a ledger, tin. */
+.w-trades{--ink:#24180f;--accent:#8a2f0c;--paint:#fff3cf;--display:'Vesper Libre',serif;--names:'Vesper Libre',serif;--sign:'Limelight','Vesper Libre',serif;--wall:url(../t/wall-trades.webp);--sheet:url(../t/sheet-trades.webp);--sheet2:url(../t/sheet-trades-2.webp);--sheet3:url(../t/sheet-trades-3.webp)}
+.w-trades .mast{max-width:1360px;padding-bottom:0}
+.w-trades .mast h1{position:relative;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:0 .3em;margin:22px 0 0;padding:26px 34px 22px;background:url(../t/trades-fascia.webp) 0 0/100% 100%;transform:rotate(-.6deg);color:#ffe7a8}
+.w-trades .mast .t-en{font:400 clamp(56px,14vw,196px)/.95 var(--sign);text-shadow:.02em .02em 0 #3a0c08,.045em .045em 0 #3a0c08}
+.w-trades .mast .t-hi{font-weight:700}
+.w-trades .mast .line{position:relative;z-index:4;margin:6px 0 26px;transform:rotate(1deg)}
+.w-trades.wing .wall{max-width:none;padding:0 18px 40px;padding-inline:max(18px,calc(50vw - 670px));background:#3b6547 url(../t/trades-boards.webp) 50% 0/960px;border-top:16px solid #5a3a20;overflow:hidden}
+.w-trades .edge{position:relative;z-index:0;margin-left:min(-18px,calc(670px - 50vw));margin-right:min(-18px,calc(670px - 50vw))}
+.w-trades .edge:nth-of-type(4n){display:block;height:78px;background:url(../t/trades-shelf.webp) 0 0/1400px 78px;margin-top:-8px;margin-bottom:10px}
+.w-trades .edge:nth-of-type(6),.w-trades .edge:nth-of-type(10){display:block;height:40px;background:url(../t/trades-string.webp) 50% 0/700px 40px;margin-bottom:-14px}
+.w-trades .bill{padding-top:26px;margin-bottom:26px}
+
+/* what the writing is on */
+.w-trades .bill .txt{--accent:#521603;border:28px solid transparent;border-image:url(../t/trades-kraft.webp) 40 fill/28px stretch;padding:0;transform:rotate(var(--tr,0deg))}
+.w-trades .b2 .txt,.w-trades .b9 .txt{border-width:34px;border-image:url(../t/trades-slate.webp) 48 fill/30px stretch;padding:6px 12px 8px;color:#f4efdf;--accent:#ffd76a}
+.w-trades .b4 .txt,.w-trades .b8 .txt,.w-trades .b12 .txt{border-width:32px;border-image:url(../t/trades-tin.webp) 48 fill/30px stretch;padding:14px 12px 10px}
+.w-trades .b3 .txt,.w-trades .b10 .txt{border:0;border-image:none;background:#efe5c6 url(../t/trades-ledger.webp) 0 6px/900px 560px;box-shadow:3px 7px 9px rgba(12,20,12,.55),1px 1px 0 #cdbf98,3px 3px 0 #e3d8b6,4px 4px 0 #b9aa82;padding:26px 26px 24px 62px}
+.w-trades .b7 .txt{border-width:34px;border-image:url(../t/trades-lime.webp) 60 fill/34px stretch;padding:0}
+.w-trades .b5 .txt{--accent:#1f3f7a;border-width:36px;border-image:url(../t/trades-cloth.webp) 46 fill/34px stretch;padding:0 2px}
+.w-trades .b3 .txt,.w-trades .b4 .txt,.w-trades .b7 .txt,.w-trades .b8 .txt,.w-trades .b10 .txt,.w-trades .b12 .txt{--accent:#8a2f0c}
+.w-trades .b5 .nm{color:#1f3f7a}
+.w-trades .nm-ur{white-space:nowrap}
+.w-trades .b2 .went b,.w-trades .b9 .went b{background:#f4efdf;color:#23292a}
+.w-trades .b2 .go,.w-trades .b9 .go{background:#f4efdf;color:#23292a}
+.w-trades .now sup a{--accent:#8a2f0c;color:#8a2f0c}
+.w-trades .nm{font-weight:700;letter-spacing:-.01em}
+.w-trades .b2 .nm,.w-trades .b4 .nm,.w-trades .b9 .nm,.w-trades .b11 .nm{font-family:var(--sign);font-weight:400;letter-spacing:0}
+.w-trades .b4 .nm{color:#8c2316}.w-trades .b9 .nm{color:#ffd76a}
+.w-trades .b11 .nm{text-transform:none}
+.w-trades .nm-hi{font-weight:700}
+.w-trades .b1{--r:-.7deg;--tr:.6deg}.w-trades .b3{--r:1.4deg;--tr:-.5deg}.w-trades .b5{--r:-.8deg;--tr:1deg}.w-trades .b6{--r:.6deg}.w-trades .b8{--tr:-.6deg}.w-trades .b10{--r:-2deg;--tr:.4deg}.w-trades .b11{--r:2deg;--tr:-.7deg}.w-trades .b12{--tr:.5deg}
+.w-trades .bare{margin-top:40px}
+/* on the entry pages the wall is patched, so painted words get a board of their own */
+.w-trades .cmp h2,.w-trades .also h2{display:table;background:#7c1f17;color:#ffe7a8;font-family:var(--sign);padding:12px 18px 8px;transform:rotate(-.6deg)}
+.w-trades .nums b{display:table;background:#7c1f17;color:#ffe7a8;font-family:var(--sign);font-size:clamp(38px,4.4vw,60px);padding:10px 14px 4px}
+.w-trades .cmp thead th{background:#24180f;color:#fff3cf;padding:9px 16px 6px}
+.w-trades .cmp thead th:first-child{background:none}
+
+@media (max-width:819px){
+ .w-trades .mast h1{padding:20px 22px 14px}
+ .w-trades .bill .txt{margin-top:-22px}
+ .w-trades .b4 .txt,.w-trades .b8 .txt{margin-top:14px}
+ .w-trades .b2 .pic,.w-trades .b7 .pic{width:78%}
+ .w-trades .b10 .pic,.w-trades .b12 .pic{width:66%;margin-left:auto}
+ .w-trades .b9 .pic{margin:0 -30px}
+ .w-trades .b3 .txt,.w-trades .b10 .txt{padding:22px 16px 20px 54px}
+}
+@media (min-width:820px){
+ .w-trades .mast .line{margin:-14px 0 26px auto}
+ .w-trades .bill .nm{font-size:clamp(27px,3.3vw,42px)}
+ .w-trades .bill .pic img{max-height:none;width:100%}
+ .w-trades .bill{margin-bottom:34px}
+ .w-trades .b1{--pc:1/9;--tc:9/13;--ty:120px}
+ .w-trades .b1 .pic{margin:-6px 10px 0 -46px}
+ .w-trades .bill.b1 .nm{font-size:clamp(38px,4.6vw,62px);line-height:.98}
+ .w-trades .b2{--pc:1/5;--tc:6/12;--ty:300px;margin-top:-250px}
+ .w-trades .b2 .pic{margin-right:-30px}
+ .w-trades .bill.b2 .nm{font-size:clamp(34px,3.9vw,52px)}
+ .w-trades .b3{--pc:9/13;--tc:2/9;--ty:90px;margin-top:-40px}
+ .w-trades .b3 .txt{margin-right:46px;padding-right:60px}
+ .w-trades .b4{--pc:6/13;--tc:1/6;--ty:0;margin-bottom:0}
+ .w-trades .b4 .pic{align-self:end;padding-left:7%;margin-bottom:-17px}
+ .w-trades .b4 .txt{margin-bottom:30px;margin-right:24px}
+ .w-trades .b5{--pc:1/7;--tc:7/12;--ty:190px}
+ .w-trades .b5 .pic{margin-left:-20px}
+ .w-trades .bill.b5 .nm{font-size:clamp(40px,5.4vw,74px);line-height:.95}
+ .w-trades .b6{--pc:4/13;--tc:1/7;--ty:430px;margin-top:0}
+ .w-trades .b6 .pic{margin-right:-50px}
+ .w-trades .b7{--pc:9/13;--tc:4/9;--ty:40px}
+ .w-trades .b7 .pic{margin-top:60px}
+ .w-trades .b8{--pc:2/6;--tc:6/11;--ty:10px;margin-bottom:0;margin-top:-40px}
+ .w-trades .b8 .pic{align-self:end;margin-bottom:-12px}
+ .w-trades .b8 .txt{margin-bottom:46px}
+ .w-trades .bill.b8 .nm{font-size:32px}
+ .w-trades .b9 .pic{grid-column:1/13;margin:0 -34px 0 -60px}
+ .w-trades .b9 .txt{grid-column:5/12;grid-row:2;margin-top:-46px}
+ .w-trades .bill.b9 .nm{font-size:clamp(38px,4.8vw,66px)}
+ .w-trades .b10{--pc:1/4;--tc:4/10;--ty:330px;margin-top:-290px}
+ .w-trades .b10 .pic{margin-left:-10px}
+ .w-trades .b10 .txt{margin-left:20px}
+ .w-trades .b11{--pc:6/13;--tc:1/6;--ty:150px;margin-top:0}
+ .w-trades .b11 .pic{margin:-44px -40px 0 24px}
+ .w-trades .b12{--pc:9/12;--tc:2/8;--ty:200px;margin-top:-130px;margin-bottom:0}
+ .w-trades .b12 .txt{margin-bottom:46px}
+ .w-trades .bare{margin-left:auto}
+}
+@media (min-width:820px) and (max-width:1060px){
+ .w-trades .b1{--pc:1/8;--tc:7/13;--ty:210px}
+ .w-trades .b2{--tc:5/13}
+ .w-trades .b4{--pc:7/13;--tc:1/7}
+ .w-trades .b5{--tc:6/13;--ty:380px}
+ .w-trades .b6{--ty:330px}
+ .w-trades .b7{--pc:8/13;--tc:2/8}
+ .w-trades .b8{--pc:1/6;--tc:6/13}
+ .w-trades .b11{--pc:6/13;--tc:1/8;--ty:330px}
+ .w-trades .b12{--pc:9/13;--tc:1/9}
+}

@@ -1,0 +1,25 @@
+/* Water: the plan of the canal runs into a painted channel, which silts up and is painted out as you go down.
+   Sheets hang where they fit round it. */
+.w-water{--ink:#14283a;--accent:#1a5580;--paint:#0f2a3c;--display:'Old Standard TT',serif;--names:'Tiro Devanagari Hindi',serif;--wall:url(../t/wall-water.webp);--sheet:url(../t/sheet-water.webp);--sheet2:url(../t/sheet-water-2.webp);--sheet3:url(../t/sheet-water-3.webp)}
+.w-water.wing .nm,.w-water .mast .t-en{font-style:italic}
+.w-water.wing .nm{letter-spacing:.02em}
+.w-water .mast .t-en{letter-spacing:.12em}
+.w-water .wall{position:relative}
+.w-water .wall::before{content:'';position:absolute;z-index:0;top:300px;bottom:520px;left:50%;width:150px;margin-left:-75px;background:url(../t/channel.webp) 0 0/100% 100%}
+.w-water .b2{--r:1.6deg}.w-water .b3{--r:-.8deg}.w-water .b5{--r:-2deg}.w-water .b6{--r:.7deg}.w-water .b8{--r:1.4deg}
+@media (min-width:820px){
+ .w-water .bill .pic img{max-height:none;width:100%}
+ .w-water .mast{padding-bottom:0}
+ .w-water .b1{--pc:5/9;--tc:9/13;--ty:150px;margin-top:-60px}
+ .w-water .b1 .pic{padding:0 6%}
+ .w-water .b2{--pc:1/6;--tc:1/6;--ty:380px;margin-top:-40px}
+ .w-water .b2 .txt{margin-right:60px}
+ .w-water .b3{--pc:5/13;--tc:1/7;--ty:350px;margin-top:-330px;margin-right:calc(var(--gutter)*-1)}
+ .w-water .b4{--pc:9/13;--tc:4/10;--ty:70px;margin-top:-60px}
+ .w-water .b5{--pc:1/8;--tc:5/11;--ty:350px;margin-top:-90px}
+ .w-water .b6{--pc:5/13;--tc:1/6;--ty:150px;margin-top:-30px}
+ .w-water .b7{--pc:2/7;--tc:6/12;--ty:300px;margin-top:-220px}
+ .w-water .b8{--pc:9/13;--tc:4/9;--ty:60px;margin-top:-40px}
+ .w-water .b9{--pc:1/6;--tc:6/12;--ty:140px;margin-top:-160px}
+ .w-water .b9 .pic{--r:-3deg}
+}

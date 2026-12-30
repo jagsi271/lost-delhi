@@ -1,0 +1,120 @@
+/* Walls and gates: one long face of dressed stone under battlements. Words are painted on the stone or lettered on enamel; most of the wall is left bare.
+   What was unbolted has left its pale patch and its holes (the backgrounds of a bill). */
+.w-walls{--ink:#17202b;--accent:#0f2f66;--paint:#17202b;--display:'Besley',serif;--names:'Hind',sans-serif;--read:'Besley',Georgia,serif;--wall:url(../t/walls-ashlar.webp);--sheet:url(../t/walls-notice.webp);--sheet2:url(../t/walls-notice.webp);--sheet3:url(../t/walls-notice.webp);background-color:#bdb5a3}
+
+/* the sky is a sheet of blue enamel; the battlements are cut out of it */
+.w-walls .mast{max-width:none;padding:22px max(var(--gutter),calc(50vw - 680px)) 206px;background:#173f86;position:relative}
+.w-walls .mast::after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:190px;background:url(../t/walls-merlons.webp) 50% 0/1080px 190px repeat-x}
+.w-walls .mast h1{margin:14px 0 12px;color:#f6f3ea}
+.w-walls .mast .t-en{padding-bottom:.12em}
+.w-walls .mast .t-en{font:800 clamp(52px,10.7vw,164px)/.92 var(--display);letter-spacing:-.045em}
+.w-walls .mast .t-hi{font-weight:700;font-size:clamp(38px,5.4vw,84px)}
+.w-walls .mast .t-ur{font-size:clamp(32px,4.6vw,70px)}
+.w-walls .crumb a{background:#f6f3ea;color:#173f86}
+.w-walls .crumb a:hover{background:#17202b;color:#fff}
+.w-walls .mast .line{transform:none;background:none;color:#f6f3ea;padding:6px 0 0;border-top:3px solid #f6f3ea;font:400 clamp(18px,1.7vw,23px)/1.35 'Overpass',var(--ui)}
+.w-walls.wing{overflow-x:clip}
+.w-walls .wall{position:relative;padding-top:40px}
+
+/* words painted straight on the stone */
+.w-walls.wing .bill .txt{border:0;border-image:none;padding:0;margin-top:22px}
+.w-walls .bill{margin-bottom:110px}
+.w-walls.wing .nm{font-weight:800;letter-spacing:-.022em;line-height:1.02}
+.w-walls.wing .nm-hi{font-weight:700}
+.w-walls .nm-ur{white-space:nowrap}
+.w-walls .bill .nm{margin-bottom:10px}
+.w-walls .no{font-family:'Overpass',var(--ui)}
+.w-walls .say{font-size:17px;line-height:1.6}
+.w-walls .went,.w-walls .now{font-family:'Overpass',var(--ui)}
+.w-walls .bill .went b{background:none;color:inherit;padding:0;margin-right:12px;font-size:19px}
+.w-walls .now{background:none;color:inherit;border:0;border-top:3px solid;padding:9px 0 0}
+.w-walls .go{transform:none;background:var(--ink);font-family:'Overpass',var(--ui);padding:14px 18px 10px}
+.w-walls .go:hover{background:var(--accent);transform:none}
+/* the notice about the twin: a small white plate held by two screws */
+.w-walls .twin{transform:none;background:#f6f5ef;color:#16407c;font-family:'Overpass',var(--ui);padding:12px 40px 9px;border:0;outline:3px solid #16407c;outline-offset:-8px;position:relative;box-shadow:0 0 0 1px #4d2413,1px 4px 5px rgba(30,22,14,.5);margin-top:20px}
+.w-walls .twin::before,.w-walls .twin::after{content:'';position:absolute;top:50%;width:9px;height:9px;margin-top:-5px;border-radius:50%;background:#54524c}
+.w-walls .twin::before{left:19px}.w-walls .twin::after{right:19px}
+.w-walls .twin:focus-visible{outline:4px solid #ffde2e;outline-offset:3px}
+
+/* plates */
+.w-walls.wing .plate,.w-walls.wing .b3 .txt,.w-walls.wing .b6 .txt,.w-walls.wing .b8 .txt,.w-walls.wing .b10 .txt{border:44px solid transparent;border-image:url(../t/walls-plate-blue.webp) 64 fill/64px stretch;padding:4px 8px 6px;color:#f6f3ea;--accent:#ffdf6b}
+.w-walls.wing .b6 .txt{border-image-source:url(../t/walls-plate-green.webp)}
+.w-walls.wing .b8 .txt{border-image-source:url(../t/walls-plate-white.webp);color:#16366f;--accent:#16407c}
+.w-walls.wing .b3 .go,.w-walls.wing .b6 .go,.w-walls.wing .b10 .go{background:#f6f3ea;color:#17202b}
+.w-walls.wing .b3 .go:hover,.w-walls.wing .b6 .go:hover,.w-walls.wing .b10 .go:hover{background:#ffdf6b}
+.w-walls .b3 .no,.w-walls .b6 .no,.w-walls .b8 .no,.w-walls .b10 .no{padding:4px 0 0 6px}
+/* municipal paper */
+.w-walls.wing .b4 .txt{border:24px solid transparent;border-image:url(../t/walls-notice.webp) 40 fill/30px stretch;padding:4px 10px 8px}
+
+.w-walls .bare{border-image:none;border:0;padding:30px 0 0;margin-top:200px;color:var(--ink);position:relative}
+.w-walls .bare h2{font-weight:800;letter-spacing:-.03em}
+.w-walls .bare::before{content:'';position:absolute;left:0;top:-170px;width:620px;max-width:100%;height:180px;background:url(../t/walls-ghost-long.webp) 0 0/100% auto no-repeat}
+.w-walls .along a{font-weight:800;letter-spacing:-.02em;background:#173f86}
+.w-walls .along a:hover{background:#17202b}
+
+@media (max-width:819px){
+ .w-walls .mast{padding-bottom:150px}
+ .w-walls .mast::after{height:134px;background-size:760px 134px}
+ .w-walls .bill:nth-of-type(3n)::after{content:'';display:block;height:120px;margin-top:80px;background:url(../t/walls-ghost-long.webp) 50% 0/100% auto no-repeat}
+ .w-walls .b2 .pic,.w-walls .b3 .pic{margin:0 calc(var(--gutter)*-1);overflow:hidden}
+ .w-walls .b3 .pic img{max-width:none;width:170%}
+ .w-walls.wing .b3 .txt,.w-walls.wing .b6 .txt,.w-walls.wing .b8 .txt,.w-walls.wing .b10 .txt{border-width:34px 24px;padding:0;margin-top:-10px}
+ .w-walls .b3 .no,.w-walls .b6 .no,.w-walls .b8 .no,.w-walls .b10 .no{padding:3px 0 6px 30px}
+ .w-walls .b5 .pic img,.w-walls .b7 .pic img{width:100%}
+ .w-walls .b8 .pic img,.w-walls .b11 .pic img{max-width:74%}
+}
+@media (min-width:820px){
+ .w-walls .bill{margin-bottom:170px;column-gap:0}
+ .w-walls .bill .pic img{max-height:none;width:100%}
+ .w-walls.wing .bill .txt{margin-top:var(--ty,60px)}
+ .w-walls .mast .t-en{white-space:nowrap}
+ .w-walls .bill{background-repeat:no-repeat}
+ .w-walls .bill .nm{font-size:var(--n,clamp(34px,4.4vw,60px))}
+
+ /* a wide plate or notice: names to the left, the account to the right */
+ .w-walls .wide .txt,.w-walls .b3 .txt,.w-walls .b8 .txt{display:flow-root}
+ .w-walls .b3 .txt>*,.w-walls .b8 .txt>*{margin-left:46%}
+ .w-walls .b3 .txt>.no,.w-walls .b3 .txt>.nm,.w-walls .b3 .txt>.nm-hi,.w-walls .b3 .txt>.nm-ur,.w-walls .b3 .txt>.went,.w-walls .b8 .txt>.no,.w-walls .b8 .txt>.nm,.w-walls .b8 .txt>.nm-hi,.w-walls .b8 .txt>.nm-ur,.w-walls .b8 .txt>.went{float:left;clear:left;margin-left:0;width:42%;text-align:left}
+
+ .w-walls .b1{--pc:1/8;--tc:8/13;--ty:90px;--n:clamp(40px,5.4vw,76px);margin-top:20px}
+ .w-walls .b1 .pic{margin:0 30px 0 -90px}
+
+ .w-walls .b2{--pc:1/13;--tc:7/13;--ty:40px}
+ .w-walls .b2 .pic{margin:0 5%}
+ .w-walls .b2 .txt{grid-row:2}
+ .w-walls .b2{background-image:url(../t/walls-arch.webp);background-position:4% 100%;background-size:36% auto;padding-bottom:40px}
+ .w-walls .b2 .txt{min-height:480px}
+
+ .w-walls .b3{--pc:1/13;--tc:2/13;--ty:14px;--n:clamp(28px,3.7vw,54px);margin-top:230px}
+ .w-walls .b3 .pic{margin:0 60px 0 -30px;z-index:3}
+ .w-walls .b3 .txt{grid-row:2}
+
+ .w-walls .b4{--pc:9/13;--tc:3/9;--ty:130px}
+ .w-walls .b4 .txt{margin-right:50px}
+ .w-walls .b4{background-image:url(../t/walls-ghost-long.webp);background-position:0 0;background-size:560px auto;padding-top:60px}
+
+ .w-walls .b5{--pc:4/13;--tc:1/7;--ty:50px;--n:clamp(48px,7.4vw,104px)}
+ .w-walls .b5 .pic{margin-right:-50px}
+ .w-walls .b5 .txt{grid-row:2}
+
+ .w-walls .b6{--pc:1/6;--tc:6/13;--ty:0;--n:clamp(38px,5vw,70px)}
+ .w-walls .b6 .txt{align-self:end;margin-bottom:70px;margin-left:-40px}
+ .w-walls .b6{background-image:url(../t/walls-ghost-long.webp);background-position:92% 40px;background-size:500px auto}
+
+ .w-walls .b7{--pc:1/11;--tc:6/13;--ty:40px;--n:clamp(36px,4.8vw,66px)}
+ .w-walls .b7 .pic{margin:0 0 0 -70px}
+ .w-walls .b7 .txt{grid-row:2}
+
+ .w-walls .b8{--pc:9/13;--tc:1/10;--ty:20px;--n:clamp(25px,3.6vw,52px)}
+ .w-walls .b8 .pic{margin:0 -8px 0 26px}
+ .w-walls .b8{background-image:url(../t/walls-ghost-disc.webp);background-position:12% 100%;background-size:290px auto;padding-bottom:150px}
+
+ .w-walls .b9{--pc:1/9;--tc:9/13;--ty:50px;--n:clamp(30px,3.3vw,48px)}
+ .w-walls .b9 .pic{margin:0 36px 0 -20px}
+ .w-walls .b10{--pc:8/12;--tc:1/7;--ty:170px}
+ .w-walls .b11{--pc:5/8;--tc:8/13;--ty:0;--n:clamp(26px,2.9vw,42px);margin-top:200px;padding:60px 0 180px;background-image:url(../t/walls-ghost-square.webp);background-position:0 0;background-size:360px auto}
+ .w-walls .b11 .txt{margin-left:50px}
+}
+/* one entry */
+.w-walls .entry .head{background:#173f86;box-shadow:inset 0 0 0 6px #173f86,inset 0 0 0 9px #f6f3ea;padding:28px 34px 20px}
+.w-walls .entry .head .nm{font-weight:800;letter-spacing:-.03em}

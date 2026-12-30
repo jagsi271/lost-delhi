@@ -1,0 +1,82 @@
+/* Khand draws the conjunct in 'sabzi' with a blot, so Hindi names are in Hind here. */
+/* Bazaars: a lane with no room in it. Stalls of coloured handbill paper stand wall to wall, two and three abreast,
+   each its own width and height, with sacking, pavement and a string of scraps between them. */
+.w-bazaar{--ink:#2a1410;--accent:#86160a;--paint:#2a1410;--display:'League Gothic',sans-serif;--names:'Hind',sans-serif;--wall:url(../t/wall-bazaar.webp);--sheet:url(../t/sheet-bazaar.webp);--sheet2:url(../t/sheet-bazaar-2.webp);--sheet3:url(../t/sheet-bazaar-3.webp);--pink:url(../t/bazaar-pink.webp);--yel:url(../t/bazaar-yellow.webp);--grn:url(../t/bazaar-green.webp);--wht:url(../t/bazaar-white.webp)}
+.w-bazaar .mast h1{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .3em}
+.w-bazaar .mast .t-en{font:400 clamp(92px,21vw,310px)/.82 'League Gothic',sans-serif;text-transform:uppercase;color:#981a0e;margin:0}
+.w-bazaar .mast .t-hi{font:600 clamp(56px,10vw,150px)/1 'Khand';color:#1f4a34}
+.w-bazaar.wing .mast .t-ur{color:#2a1410}
+.w-bazaar .mast::after{content:'';display:block;position:relative;z-index:6;height:122px;margin:14px calc(var(--gutter)*-1) -44px;background:url(../t/bazaar-string.webp) 0 0/1200px auto repeat-x;pointer-events:none}
+.w-bazaar .wall{padding-top:0;overflow:hidden}
+
+.w-bazaar .mast .line{margin-top:16px}
+.w-bazaar.one .nm{text-transform:uppercase;letter-spacing:.01em}
+.w-bazaar.one .head .nm{font-size:clamp(44px,8vw,96px);line-height:.94}
+.w-bazaar.one h2,.w-bazaar .bare h2{letter-spacing:.015em}
+.w-bazaar.one .nums b{color:#7c1410}
+
+/* the stall: a coloured sheet over an older one, and no third sheet for the words */
+.w-bazaar .bill{z-index:1;margin:0 -8px 4px;padding:26px 26px 30px}
+.w-bazaar .bill::before,.w-bazaar .bill::after{content:'';position:absolute;z-index:-1;inset:0;border:24px solid transparent;border-image:var(--p,var(--wht)) 40 fill/24px stretch;transform:rotate(var(--t,0deg))}
+.w-bazaar .bill::after{z-index:-2;inset:-8px -5px -14px 4px;border-image-source:var(--q,var(--grn));transform:rotate(var(--u,-.9deg))}
+.w-bazaar .bill .pic{margin:-26px -14px 0}
+.w-bazaar .bill .txt{border:0;border-image:none;padding:0;margin-top:14px}
+.w-bazaar .b1,.w-bazaar .b6{--p:var(--pink);--q:var(--yel)}.w-bazaar .b3,.w-bazaar .b8{--p:var(--yel);--q:var(--pink)}.w-bazaar .b4,.w-bazaar .b7{--p:var(--grn);--q:var(--wht)}.w-bazaar .b5{--q:var(--pink)}
+.w-bazaar .b1{--t:-.4deg;--u:.7deg}.w-bazaar .b3{--t:.4deg;--u:-.7deg}.w-bazaar .b4{--t:-.3deg;--u:.8deg}.w-bazaar .b5{--t:.5deg;--u:-.6deg}.w-bazaar .b6{--t:.3deg;--u:-1deg}.w-bazaar .b7{--t:-.4deg;--u:.6deg}.w-bazaar .b8{--t:.5deg;--u:-.8deg}
+.w-bazaar .bill .nm{font:400 clamp(46px,12.5vw,66px)/.92 'League Gothic',sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:8px 0 8px}
+.w-bazaar .bill .nm-hi{font:700 25px/1.3 'Hind'}
+.w-bazaar .bill .go{font:600 22px/1 'Khand';padding:13px 18px 10px}
+.w-bazaar .bill .no{font:400 30px/1 'League Gothic';background:var(--accent);color:#fff;display:table;padding:5px 10px 3px}
+.w-bazaar .b2 .nm,.w-bazaar .b8 .nm{font-family:'Alfa Slab One',serif;font-size:clamp(33px,8.6vw,44px);line-height:1;text-transform:none;letter-spacing:0}
+.w-bazaar .b4 .nm,.w-bazaar .b7 .nm{font-family:'Khand',sans-serif;font-weight:600;font-size:clamp(42px,11vw,56px);line-height:.94;text-transform:none}
+.w-bazaar .b1 .nm{color:#7c1410}.w-bazaar .b3 .nm{color:#1f4a34}.w-bazaar .b4 .nm{color:#1d3f86}.w-bazaar .b5 .nm{color:#17356f}.w-bazaar .b6 .nm{color:#1f4a34}.w-bazaar .b7 .nm{color:#8c1450}.w-bazaar .b8 .nm{color:#14494a}
+/* sacking: the words are on a label tied to it */
+.w-bazaar .b2{background:url(../t/bazaar-sack.webp) 0 0/300px;padding:26px 22px 34px;box-shadow:0 5px 12px rgba(30,16,8,.5)}
+.w-bazaar .b2::before,.w-bazaar .b2::after,.w-bazaar .b9::before,.w-bazaar .b9::after{display:none}
+.w-bazaar .b2 .pic{margin:-44px -30px 0}
+.w-bazaar .b2 .txt,.w-bazaar .b9 .txt{border:22px solid transparent;border-image:var(--wht) 40 fill/22px stretch;margin:-18px -8px 0}
+/* a price list: ruled */
+.w-bazaar .b5 .say{line-height:32px;background:repeating-linear-gradient(transparent 0 30px,#b0796e 30px 31px,transparent 31px 32px)}
+/* pavement: books laid round two sides, as the market was */
+.w-bazaar .b9{background:url(../t/bazaar-pavement.webp) 0 0/420px;padding:44px 14px 18px;box-shadow:0 5px 12px rgba(30,16,8,.5)}
+.w-bazaar .b9 .pic{margin:0}
+.w-bazaar .b9 .txt{margin-top:-30px}
+.w-bazaar .bare{margin-top:60px}
+
+/* two lanes of floats: each stall is as tall as what it holds, and the next one is pushed up against it */
+@media (min-width:820px){
+ .w-bazaar .bill{display:block;float:left;clear:both;width:calc(100% + 14px);margin:0 -7px -4px}
+ .w-bazaar .b2,.w-bazaar .b3,.w-bazaar .b4,.w-bazaar .b5,.w-bazaar .b7,.w-bazaar .b8{width:calc(50% + 14px);clear:left}
+ .w-bazaar .b3,.w-bazaar .b5,.w-bazaar .b8{float:right;clear:right}
+ .w-bazaar .bare{clear:both}
+ .w-bazaar .wall::after{content:'';display:block;clear:both}
+ .w-bazaar .bare{float:left;width:100%;max-width:none}
+ .w-bazaar .bill .pic img{width:100%;max-height:none}
+ .w-bazaar .b1 .txt,.w-bazaar .b6 .txt{columns:2;column-gap:34px;margin-top:22px}
+ .w-bazaar .b1 .no,.w-bazaar .b1 .nm,.w-bazaar .b6 .no,.w-bazaar .b6 .nm{column-span:all}
+ .w-bazaar .b1 .nm{font-size:clamp(70px,7.4vw,102px);line-height:.88}
+ .w-bazaar .b6 .nm{font-size:clamp(76px,9.4vw,132px);line-height:.88}
+ .w-bazaar .b1 .pic{margin:-40px -34px 0 -34px;--r:-1deg}
+ .w-bazaar .b2 .pic{margin-top:0}
+ .w-bazaar .b6 .pic{margin:-30px -30px 0;--r:.6deg}
+ .w-bazaar .b1 .now,.w-bazaar .b6 .now{break-inside:avoid;margin-top:0}
+ .w-bazaar .b3 .pic{margin:-34px 4% 0 2%}
+ .w-bazaar .b5 .pic{width:88%;margin:-46px 0 0 14%;--r:2deg}
+ .w-bazaar .b8 .pic{margin:-40px -20px 0;--r:-4deg}
+ .w-bazaar .b9{display:grid;grid-template-columns:23fr 77fr;padding:26px 22px 22px}
+ .w-bazaar .b9 .pic{grid-column:1/3;grid-row:1}
+ .w-bazaar .b9 .txt{grid-column:2/3;grid-row:1;margin:14px 0 26% 10px}
+}
+@media (min-width:1080px){
+ .w-bazaar .b1,.w-bazaar .b6{width:calc(66.666% + 14px);clear:left}
+ .w-bazaar .b2,.w-bazaar .b3,.w-bazaar .b4,.w-bazaar .b5,.w-bazaar .b7,.w-bazaar .b8{width:calc(33.333% + 14px)}
+ .w-bazaar .b2,.w-bazaar .b5,.w-bazaar .b7{float:right;clear:right}
+ .w-bazaar .b3,.w-bazaar .b8{float:left;clear:left}
+ .w-bazaar .b3{width:calc(30.5% + 14px)}
+ .w-bazaar .b4{float:left;clear:none;width:calc(36.1% + 14px)}
+ .w-bazaar .b8{width:calc(37% + 14px)}
+ .w-bazaar .b9{float:right;clear:right;width:calc(63% + 14px)}
+ /* what is left of older bills, where a stall stands empty */
+ .w-bazaar .b5+.edge,.w-bazaar .b8+.edge{display:block;pointer-events:none;background:url(../t/bazaar-wad.webp) 50% 0/100% auto no-repeat;float:left;width:29%;height:320px}
+ .w-bazaar .b5+.edge{background-image:url(../t/bazaar-wad2.webp);float:right;clear:right;width:33.333%;height:150px}
+}

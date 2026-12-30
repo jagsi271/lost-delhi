@@ -1,0 +1,129 @@
+/* Names and papers: a signboard painted over for a century. Every entry is a coat of gloss the full width of the page,
+   lettered by hand, chipped along its foot so the older coats show. Shadowy words behind are the names under the names. */
+.w-names{--ink:#141a24;--accent:#0f5b3c;--paint:#f1ead2;--display:'Overpass',sans-serif;--names:'Mukta',sans-serif;--sten:'Stardos Stencil',serif;--wall:url(../t/wall-names.webp);--sheet:url(../t/sheet-names.webp);--sheet2:url(../t/sheet-names-2.webp);--sheet3:url(../t/sheet-names-3.webp);--p:max(var(--gutter),calc(50vw - 640px));--film:url(../t/names-gloss.webp)}
+.w-names .nm,.w-names h2{font-weight:700}
+.w-names .nm-hi{font-weight:700}
+.w-names .nums b{font-weight:700}
+
+/* the wing's own name, painted three times, one coat under another */
+.w-names .mast{max-width:none;padding:14px 0 0;position:relative;z-index:2}
+.w-names .mast .crumb{padding:0 var(--p) 14px}
+.w-names .mast h1{margin:0}
+.w-names .mast h1 span{display:block;position:relative;margin:0;padding:.2em var(--p) 46px;background:var(--film),var(--b)}
+.w-names .mast h1 span::after{content:'';position:absolute;left:0;right:0;bottom:-110px;height:150px;background:var(--e) 0 0/1300px 150px repeat-x;pointer-events:none}
+.w-names .mast .t-en{--b:#e0d6b9;--e:url(../t/names-edge-cream.webp);z-index:3;color:#141a24;font-weight:700;font-size:clamp(50px,11vw,150px);line-height:.9;letter-spacing:-.03em;padding-top:.34em}
+.w-names .mast .t-hi{--b:#7b2a1d;--e:url(../t/names-edge-oxide.webp);z-index:2;color:#f1ead2;font-weight:700;font-size:clamp(38px,6.6vw,104px);line-height:1.1;padding-top:90px}
+.w-names .mast .t-ur{--b:#191a1b;--e:url(../t/names-edge-black.webp);z-index:1;color:#f1ead2;font-size:clamp(28px,4.4vw,64px);line-height:2;text-align:left;padding-top:82px}
+.w-names .mast .line{position:relative;z-index:4;transform:none;background:#191a1b;color:#f1ead2;padding:0 0 26px;font:400 23px/1.2 var(--sten);display:block;margin:-34px 0 0;padding-inline:var(--p)}
+
+.w-names .wall{max-width:none;padding:0;overflow:hidden}
+.w-names .bill{--b:#8f9999;--f:#141a24;--go:#141a24;margin:0;padding:128px var(--p) 78px;background:var(--film),var(--gh,none) var(--gx,0) var(--gy,90px)/var(--gw,130%) no-repeat,var(--b);color:var(--f)}
+.w-names .edge{display:block;position:relative;z-index:3;height:150px;margin:-40px 0 -110px;background:url(../t/names-edge-grey.webp) var(--ex,0) 0/1300px 150px repeat-x;pointer-events:none}
+.w-names .bill .pic{z-index:4}
+.w-names .bill .pic img{max-height:none;width:100%}
+.w-names .bill .txt{z-index:5;border:0;border-image:none;padding:0;margin-top:20px}
+.w-names .bill .nm{font-size:clamp(36px,10vw,58px);line-height:.98;letter-spacing:-.02em}
+.w-names .bill .nm-hi{font-size:clamp(27px,3vw,40px)}
+.w-names .bill .nm-ur{font-size:clamp(25px,2.8vw,36px)}
+.w-names .bill .went b{background:var(--f);color:var(--b)}
+.w-names .bill .go{background:var(--go);color:var(--gt,#fff)}
+.w-names .bill .now{--accent:#0f5b3c}
+.w-names .bill .twin{border:3px solid #14120f;background:#e0d6b9;transform:rotate(-1.2deg);font-size:17px}
+.w-names .bill .twin:hover{background:#ffde2e}
+
+/* the coats, in the order they were put on */
+.w-names .b1{--b:#1d4636;--f:#f1ead2;--accent:#f0cf6a;--go:#f1ead2;--gt:#141a24;--gh:url(../t/names-ghost-great-place.webp)}
+.w-names .b2{--b:#e0d6b9;--accent:#8a2417;--go:#8a2417;--gh:url(../t/names-ghost-octroi.webp)}
+.w-names .b3{--b:#7b2a1d;--f:#f6efda;--accent:#ffd97a;--go:#f1ead2;--gt:#141a24;--gh:url(../t/names-ghost-kildare.webp)}
+.w-names .b4{--b:#9aab9b;--accent:#6b1710;--go:#6b1710;--gh:url(../t/names-ghost-evening.webp)}
+.w-names .b5{--b:#1b2b49;--f:#f1ead2;--accent:#f0cf6a;--go:#f1ead2;--gt:#141a24;--gh:url(../t/names-ghost-qaumi.webp)}
+.w-names .b6{--b:#cdbd92;--accent:#7a1f14;--go:#1b2b49;--gh:url(../t/names-ghost-1837.webp)}
+.w-names .b7{--b:#191a1b;--f:#efe8d3;--accent:#f0cf6a;--go:#f1ead2;--gt:#141a24;--gh:url(../t/names-ghost-madrasa.webp)}
+.w-names .b8{--b:#8f9999;--accent:#5f140d;--go:#1d4636;--gh:url(../t/names-ghost-24000.webp)}
+.w-names .b1+.edge{background-image:url(../t/names-edge-green.webp)}.w-names .b2+.edge{--ex:-300px;background-image:url(../t/names-edge-cream.webp)}.w-names .b3+.edge{--ex:-700px;background-image:url(../t/names-edge-oxide.webp)}.w-names .b4+.edge{background-image:url(../t/names-edge-ward.webp)}
+.w-names .b5+.edge{--ex:-500px;background-image:url(../t/names-edge-navy.webp)}.w-names .b6+.edge{--ex:-900px;background-image:url(../t/names-edge-buff.webp)}.w-names .b7+.edge{background-image:url(../t/names-edge-black.webp)}
+.w-names .b2 .nm{font-family:var(--sten);font-size:clamp(46px,13vw,64px);line-height:.92;text-transform:uppercase;padding-bottom:78px;background:url(../t/names-boom.webp) 0 100%/1300px 66px repeat-x;margin:6px calc(var(--p)*-1) 12px;padding-left:var(--p);padding-right:var(--p);letter-spacing:0}
+.w-names .b1 .nm{text-transform:uppercase}
+.w-names .b3 .nm-hi{font-size:clamp(46px,7vw,92px);line-height:1.12;margin:4px 0}
+.w-names .b5 .nm-ur{font-size:clamp(46px,6vw,84px)}
+.w-names .b7 .pic{margin:0 calc(var(--p)*-1)}
+.w-names .b7{padding-bottom:0}
+.w-names .b7 .pic{top:84px}
+.w-names .b8 .txt{background:#e9e2cc;color:#141a24;border:3px solid #1d4636;outline:3px solid #1d4636;outline-offset:-13px;padding:26px 24px 24px}
+.w-names .bare{margin:130px auto 30px;color:#100e0c}
+
+@media (max-width:819px){
+ .w-names .b1 .pic{margin:0 -10px}
+ .w-names .b2 .pic{width:78%;margin-left:auto}
+ .w-names .b3 .pic{margin-left:-30px}
+ .w-names .b4 .pic{margin:0 -16px}
+ .w-names .b5 .pic{width:84%}
+ .w-names .b7{display:flex;flex-direction:column-reverse}.w-names .b7 .txt{margin-top:0}.w-names .b7 .pic{margin-top:24px}.w-names .b7 .pic img{width:180%;max-width:none;margin-left:-62%}
+}
+@media (min-width:820px){
+ .w-names .mast .line{position:absolute;right:var(--p);bottom:56px;margin:0;padding:0;background:none;font-size:clamp(20px,2.3vw,30px);text-align:right;max-width:56%}
+ .w-names .bill .txt{pointer-events:none}.w-names .bill .txt>*{pointer-events:auto}
+ .w-names .bill .txt{margin-top:0}
+ /* 1: the plate runs right across, the lettering under it */
+ .w-names .b1{--gy:97%;--gw:104%;--gx:20px}
+ .w-names .b1 .pic{grid-column:1/13;margin:0 -20px 0 -64px;--r:-1.2deg}
+ .w-names .b1 .txt{grid-column:1/13;grid-row:2;margin-top:34px;display:grid;grid-template-columns:7fr 5fr;column-gap:56px;align-items:start}
+ .w-names .b1 .txt>*{grid-column:2;justify-self:start}
+ .w-names .b1 .txt>.nm{grid-column:1;grid-row:1/span 5;font-size:clamp(44px,6.4vw,92px);margin-top:0}
+ .w-names .b1 .txt>.no{grid-row:1}.w-names .b1 .txt>.nm-hi{grid-row:2}
+ /* 2: stencil the width of the wall, a barrier under it, the pass spiked over both */
+ .w-names .b2{--gw:88%;--gx:-30px;--gy:96%}
+ .w-names .b2 .pic{grid-column:9/13;z-index:6;margin:-70px 0 -20px 10px;--r:1.4deg}
+ .w-names .b2 .txt{grid-column:1/13}
+ .w-names .b2 .nm{font-size:clamp(66px,9.4vw,140px);padding-right:44vw}
+ .w-names .b2 .say,.w-names .b2 .now{max-width:56%}
+ .w-names .b2 .say{font-size:20px}
+ /* 3: cases stand on the edge of the coat */
+ .w-names .b3{--gw:92%;--gx:120px;--gy:40px}
+ .w-names .b3 .pic{grid-column:1/8;align-self:end;margin:-60px 0 0 -40px}
+ .w-names .b3 .txt{grid-column:8/13;padding:60px 0 100px 26px}
+ .w-names .b3 .nm{font-size:clamp(34px,4vw,56px)}
+ .w-names .b3 .pic,.w-names .b4 .pic{top:46px}
+ /* 4: one line of thin tall lettering, a tent pitched on the edge */
+ .w-names .b4{--gw:76%;--gx:-40px;--gy:98%}
+ .w-names .b4 .nm{font-size:8.7vw;font-weight:400;white-space:nowrap;letter-spacing:-.05em;margin:0 -60vw 10px 0}
+ .w-names .b4 .txt{grid-column:1/5;padding-bottom:90px}
+ .w-names .b3,.w-names .b4{padding-bottom:0}
+ .w-names .b4 .pic{grid-column:5/13;align-self:end;margin:13vw calc(var(--p)*-1) 0 10px}
+ /* 5: the paper hangs down the middle, over the edge */
+ .w-names .b5{--gw:78%;--gx:-60px;--gy:120px}
+ .w-names .b5 .pic{grid-column:5/10;margin:-96px 26px -122px 4px;--r:-1.6deg}
+ .w-names .b5 .txt{grid-column:1/13;display:grid;grid-template-columns:4fr 5fr 3fr;grid-template-rows:auto auto auto auto auto 1fr auto;column-gap:20px;align-items:start}
+ .w-names .b5 .txt>*{grid-column:1;justify-self:start;margin-right:10px}
+ .w-names .b5 .txt>.say,.w-names .b5 .txt>.go{grid-column:3}
+ .w-names .b5 .txt>.say{grid-row:1/7}.w-names .b5 .txt>.go{grid-row:7}.w-names .b5 .txt>.now{grid-row:6}
+ .w-names .b5 .nm-ur,.w-names .b7 .nm-ur{text-align:left}
+ .w-names .b5 .nm{font-size:clamp(34px,4.2vw,62px)}
+ /* 6: small stone, large quiet */
+ .w-names .b6{--gw:56%;--gx:104%;--gy:20px;padding-bottom:120px}
+ .w-names .b6 .pic{grid-column:2/7;margin-top:30px;--r:2deg}
+ .w-names .b6 .txt{grid-column:7/13;padding:40px 40px 0 34px}
+ .w-names .b6 .nm{font-size:clamp(40px,5vw,72px)}
+ .w-names .b6 .nm-hi{font-size:44px}.w-names .b6 .nm-ur{font-size:42px}
+ /* 7: text either side of the one leaf that stands up out of the drift */
+ .w-names .b7{--p:4vw;--gw:100%;--gx:0;--gy:80px}
+ .w-names .b7 .txt{grid-column:1/13;display:grid;grid-template-columns:36vw 31vw 1fr;grid-template-rows:auto auto auto auto auto 1fr auto;column-gap:0;align-items:start}
+ .w-names .b7 .txt>*{grid-column:1;justify-self:start}
+ .w-names .b7 .txt>.nm{grid-column:1/4;font-size:min(5.5vw,78px);white-space:nowrap}
+ .w-names .b7 .txt>.now{grid-column:3;grid-row:3/7;margin-top:8px}.w-names .b7 .txt>.say{padding-right:12px}
+ .w-names .b7 .pic{grid-column:1/13;grid-row:2;margin-top:-13vw}
+ /* 8: a ministry board, and the book lying across its corner */
+ .w-names .b8{--gw:80%;--gx:110%;--gy:96%;padding-bottom:130px}
+ .w-names .b8 .pic{grid-column:6/13;margin:0 -30px 0 -40px;--r:-2.2deg}
+ .w-names .b8 .txt{grid-column:1/6;margin-top:56px;padding:34px 34px 32px}
+ .w-names .b8 .nm{font-size:clamp(34px,4vw,54px)}
+}
+
+/* inside an entry: figures and headings that would sit on the bare wall get a coat of paint of their own */
+.w-names .nums{gap:10px}
+.w-names .nums li{background:var(--film),#1d4636;padding:12px 16px 14px}
+.w-names .nums .n2{background:var(--film),#7b2a1d}.w-names .nums .n3{background:var(--film),#191a1b;margin-left:22px}.w-names .nums .n4{background:var(--film),#1b2b49}
+.w-names .nums b{letter-spacing:-.02em}
+.w-names .cmp h2,.w-names .also h2{display:table;background:var(--film),#7b2a1d;padding:10px 18px 5px}
+.w-names .also h2{background:var(--film),#1d4636}
+.w-names .cmp thead th.th,.w-names .cmp thead th.nw{background:#191a1b;padding:9px 16px 7px}
