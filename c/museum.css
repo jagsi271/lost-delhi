@@ -359,3 +359,36 @@ summary{font:600 17px/1.4 var(--ui);cursor:pointer;padding:8px 0}
 .pin{scroll-margin:42vh 20px}
 /* on wide screens a narrow object hangs to the right, so the tear does not start on top of it */
 @media (min-width:900px){.stage .lost.tall{left:56%}.stage .lost.mid{left:26%}}
+/* the post card at the end of the wall */
+.write{margin:64px 0 26px;scroll-margin-top:24px}
+.write h2{font:400 clamp(46px,7vw,92px)/1 'Rozha One';margin-bottom:12px}
+.write .intro{max-width:36ch}
+.write .fine{font:400 16px/1.45 var(--ui);max-width:62ch;margin-top:22px}
+.postcard{position:relative;margin-top:26px;max-width:1080px;color:#2b1a12;background:#ead7a8 url(../t/card.webp) 0 0/960px;padding:22px 30px 26px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);transform:rotate(-.7deg);box-shadow:0 2px 0 #c9b27c,0 14px 26px rgba(20,8,4,.55)}
+.postcard .bot{display:none}
+.postcard .pc{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:0 22px;align-items:center;justify-content:center;color:#7d2a1c;border-bottom:2px solid #7d2a1c;padding:0 130px 8px 0;margin-bottom:16px}
+.postcard .pc .en{font:400 clamp(34px,4.6vw,58px)/1 'League Gothic';text-transform:uppercase;letter-spacing:.05em}
+.postcard .pc [lang=hi]{font:400 clamp(20px,2.4vw,30px)/1.2 'Yatra One'}
+.postcard .pc [lang=ur]{font-size:clamp(15px,1.8vw,22px);line-height:2}
+.postcard .msg{padding-right:26px;border-right:2px solid #7d2a1c}
+.postcard .adr{position:relative;padding-left:26px;display:flex;flex-direction:column}
+.postcard label{display:block;font:600 16px/1.3 var(--ui)}
+.postcard textarea,.postcard input[type=email]{display:block;width:100%;margin:0;border:0;border-radius:0;color:#1d2a55;font:400 18px/34px 'Special Elite',var(--ui);background:transparent}
+.postcard textarea{height:312px;padding:0 4px;resize:vertical;background:repeating-linear-gradient(transparent 0 32px,#a8825a 32px 33px,transparent 33px 34px) local}
+.postcard input[type=email]{height:44px;padding:6px 4px 0;border-bottom:2px solid #7d2a1c}
+.postcard textarea:focus,.postcard input:focus{outline:3px solid #1d2a55;outline-offset:3px}
+.postcard .to{font:400 clamp(27px,3vw,38px)/1.12 'Rozha One';padding:26px 0 30px;max-width:calc(100% - 128px)}
+.postcard .to span{display:block;font:600 16px/1.3 var(--ui)}
+.stamp{position:absolute;right:0;top:-62px;width:112px;height:auto;transform:rotate(2.2deg);filter:drop-shadow(0 1px 2px rgba(40,20,10,.5));}
+.mark{position:absolute;right:38px;top:-20px;width:250px;height:auto;opacity:0;transform:rotate(-9deg) scale(1.5);mix-blend-mode:multiply;pointer-events:none}
+.posted .mark{opacity:.82;transform:rotate(-9deg);transition:transform .22s cubic-bezier(.3,0,.9,.5),opacity .12s}
+.postcard button{align-self:flex-start;margin-top:22px;border:0;border-radius:0;background:#b3201c;color:#fff;font:400 32px/1 'League Gothic';text-transform:uppercase;letter-spacing:.06em;padding:13px 26px 11px;cursor:pointer}
+.postcard button:hover{background:#2b1a12}
+.postcard button:focus-visible{outline:3px solid #1d2a55;outline-offset:3px}
+.postcard .sent{grid-column:1/-1;font:600 18px/1.4 var(--ui)}
+.postcard .sent:not(:empty){margin-top:18px}
+.postcard .sent.bad{background:#2b1a12;color:#fff;padding:10px 14px 8px}
+@media (max-width:760px){.postcard{grid-template-columns:minmax(0,1fr);padding:18px 18px 22px;transform:rotate(-.4deg)}.postcard .pc{justify-content:flex-start;padding-right:96px;gap:0 14px;min-height:96px;align-content:center}.postcard .msg{padding:0;border:0}.postcard textarea{height:272px}.postcard .adr{position:static;padding:0}.postcard .to{display:none}.postcard .adr label{margin-top:22px}.stamp{width:84px;right:16px;top:12px}.mark{width:190px;right:26px;top:34px}}
+@media (prefers-reduced-motion:reduce){.posted .mark{transition:none}}
+@media print{.write{display:none}}
+

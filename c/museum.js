@@ -51,4 +51,19 @@ if(maps.length){
  var aim=function(){var e=location.hash.length>1&&document.getElementById(location.hash.slice(1)),m=e&&e.closest('[data-map]');show(m?m.id.slice(4):'walled-city');if(m){var p=m.querySelector('.pan'),g=m.querySelector('.ground2');g.style.setProperty('--zoom',1.6);p.scrollLeft=e.offsetLeft-p.clientWidth/2;p.scrollTop=e.offsetTop-p.clientHeight/2;m.scrollIntoView();e.focus({preventScroll:true})}};
  addEventListener('hashchange',aim);aim();
 }
+/* the post card */
+var pc=document.querySelector('[data-write]');
+if(pc&&window.fetch){
+ var say=pc.querySelector('.sent'),go2=pc.querySelector('button'),fl=$('textarea,[type=email]',pc),busy=0,done=0;
+ pc.addEventListener('submit',function(e){e.preventDefault();if(busy)return;
+  if(done){done=0;pc.reset();pc.classList.remove('posted');fl.forEach(function(x){x.readOnly=false});go2.textContent='Post it';say.textContent='';fl[0].focus();return}
+  if(!fl[0].value.trim()){fl[0].value='';pc.reportValidity();return}
+  busy=1;go2.textContent='Posting';say.className='sent';say.textContent='Your card is on its way.';
+  var o={};new FormData(pc).forEach(function(v,k){o[k]=v});
+  var ab=new AbortController(),tm=setTimeout(function(){ab.abort()},25000);
+  fetch(pc.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(o),signal:ab.signal}).then(function(r){return r.json().then(function(j){if(!r.ok||!j.success)throw r.status})}).then(function(){
+   done=1;pc.querySelector('[data-day]').textContent=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}).toUpperCase();pc.classList.add('posted');fl.forEach(function(x){x.readOnly=true});go2.textContent='Write another';say.textContent='Sent. Thank you, your card has reached the museum.'
+  }).catch(function(x){say.className='sent bad';go2.textContent='Post it again';say.textContent=x===429?'Not sent: too many cards came in just now. Your words are still here, so try again in a few minutes.':'Not sent. Your words are still here. Check your connection and try again in a minute.'}).then(function(){clearTimeout(tm);busy=0})
+ })
+}
 })();
